@@ -47,3 +47,5 @@ def pytest_runtest_makereport(item, call):
     from pytest_html import extras as html_extras
     extras.append(html_extras.image(os.path.abspath(path)))
     report.extras = extras
+
+    
